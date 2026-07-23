@@ -1,0 +1,12 @@
+tamara\com\auth2\controller\package-info.class
+tamara\com\auth2\repository\UserRepository.class
+tamara\com\auth2\AuthorizationServer.class
+tamara\com\auth2\server\package-info.class
+tamara\com\auth2\package-info.class
+tamara\com\auth2\model\UserEntity.class
+tamara\com\auth2\service\CustomUserDetailsService.class
+tamara\com\auth2\controller\LoginController.class
+tamara\com\auth2\service\package-info.class
+tamara\com\auth2\AuthorizationServerConfig.class
+tamara\com\auth2\repository\package-info.class
+tamara\com\auth2\model\package-info.class

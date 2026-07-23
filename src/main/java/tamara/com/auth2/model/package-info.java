@@ -1,0 +1,1 @@
+package tamara.com.auth2.model;
