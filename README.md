@@ -1,2 +1,2 @@
-# tamara-ouauth2-autorization-server
+# tamara-oauth2-autorization-server
 OAuth2 Authorization server demo
